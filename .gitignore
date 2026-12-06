@@ -1,0 +1,14 @@
+﻿build/
+run/
+run-data/
+.gradle/
+.idea/
+out/
+backup/
+native/
+reference/
+test-kit/
+.mcp.json
+*.iml
+*.log
+test-kit/*.jar
